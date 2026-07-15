@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./../../assets/css/output.css" rel="stylesheet">
+
+        <title>Max Mohr - fynd</title>
+        <meta name="description" content="Max Mohr - fynd">
+
+        <link href="/">
+    </head>
+
+    <body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 antialiased text-pretty">
+        <!-- Header -->
+        <header class="sticky top-0 z-10 border-b border-slate-200 transition-transform duration-200 ease-in-out dark:border-slate-500 backdrop-blur-lg">
+            <nav class="mx-auto flex flew-row max-w-5xl px-6 py-4 text-slate-700 dark:text-slate-300">
+                <a href="/" class=" hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">home</a>
+                <p class="cursor-default">/</p>
+                <a href="/projects" class="hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">projects</a>
+                <p class="cursor-default">/fynd</p>
+            </nav>
+        </header>
+
+        <main class="mx-auto max-w-5xl px-6 pt-6 pb-16">
+            <!-- Project header -->
+            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
+                <p class="text-lg">
+                    2023
+                </p>
+                <span class="text-md cursor-default">•</span>
+                <p class="text-lg">
+                    Student project
+                </p>
+            </div>
+            <h1 class="mt-16 text-4xl font-bold tracking-tight">
+                fynd
+            </h1>
+            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
+                <a href="https://github.com/maxjmohr/fynd" target="_blank" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                    GitHub
+                </a>
+            </div>
+
+            <!-- Content -->
+            <div class="flex flex-col mt-6 gap-4 text-2xl/9 text-slate-700 dark:text-slate-300">
+                <p>
+                    Many of us have been in vacation planning situations where we were stuck and thought...
+                </p>
+                <p class="italic">
+                    I liked that last summer holiday in Barcelona. And that Easter trip to New York! Maybe I could find some similar destination for this summer... something new. But where? Those blog posts are all so subjective and biased. And the travel agencies are just trying to sell me something. I wish I had a neutral source to suggest me some destinations.
+                </p>
+                <p>
+                    fynd (find your next destination) is a web application that helps you find your next travel destination based on your previous travel experiences. It uses a recommendation engine taking into account the characteristics and time period of the destinations you visited. To realize this, we needed to gather various data on the different fascettes of each location. We stored this data in a database to then conduct the similarity analysis and suggest the most similar travel destinations via a frontend application to the user.
+                </p>
+                <p>
+                    We collected data for various categories from a wide range of sources, making use of APIs and web scraping. Each category was represented by a set of features, in our case called dimensions. We captured cultural diversity through the number of dining options, touristic sights as well as leisure activities. For the cost category, we combined flight prices, hotel prices and cost of living. Reachability measures the time it takes to get to the destination; we fixed the departure locations to limit the calculation complexity. We estimated routes for automobile, public transport and flights. We further collected historical weather and geographical data. Safety and health data from governmental authorities and NGOs completed our set of categories. We stored all this data in a PostgreSQL database hosted on bwCloud.
+                </p>
+                <p>
+                    <img class="md:float-right h-auto max-w-full md:max-w-sm my-4 md:mt-0 md:mb-2 md:ml-2 rounded-md dark:brightness-85" src="./images/fynd_relevance.png" alt="Heatmap of bias detections" loading="lazy" decoding="async">
+                    Based on the data, we calculated granular scores for each category. Some of the scores were time- and origin-dependent (e.g. reachability) and thus needing an adaptable frontend depending on the user input. This left us with a set of standardized scores for each destination, sort of like embeddings in a highly-dimensional space. Using our standardized scores, we were able to assign  relevances comparing each city with the user's previous destinations. The relevance metric is the average Euclidian distance of the all previous destinations to all other destinations, the highest relevance indicating the smallest distance, i.e. most similar result.
+                </p>
+                <p>
+                    To provide a user-friendly interface for our recommendation engine, we built an application based on Django. The frontend was designed to be intuitive, allowing users to input their previous travel experiences and preferences. In an advanced mode, users could also adjust the relevance ranking further e.g. weighing of categories or adjusting whether category should be similar or not. AI-generated summaries and comparisons to previous locations were provided to give users more context and information about the suggested destinations.
+                </p>
+                <p>
+                    All in all, the tool actually works and provides relevant suggestions for new travel destinations. The application was well-received by our peers and instructors, and we ourselves have used it for our own holiday planning.
+                </p>
+                <p class="mt-4 italic">
+                    Note1. Our idea was inspired by Peter Level's
+                    <a href="https://nomads.com"
+                    target="_blank"
+                    class="hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                        Nomad List,
+                    </a>
+                    a platform for digital nomads to find the best places to live and work remotely.
+                </p>
+                <p class="italic">
+                    Note2. This application was built before people started using AI tools to generate travel suggestions. Still, fynd's recommendation engine and collected data remains useful as it is objective and truly unbiased.
+                </p>
+            </div>
+
+            <!-- Gallery -->
+            <div class="my-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <iframe class="h-full min-h-60 w-full rounded-md dark:brightness-85" src="https://www.youtube.com/embed/TYnTIfUbP7E" title="fynd demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" decoding="async"></iframe>
+                <img class="h-auto max-w-full rounded-md dark:brightness-85" src="./images/pin.png" alt="Me at re:publica" loading="lazy" decoding="async">
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <nav class="mx-auto flex max-w-5xl flex-row gap-2 items-center justify-left px-6 py-4 text-slate-700 dark:text-slate-300">
+                <p class="cursor-default">© 2026 Max Mohr</p>
+                <span class="text-xs cursor-default">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="hover:text-slate-600 dark:hover:text-slate-400 cursor-pointer">Repository</a>
+            </nav>
+        </footer>
+
+        <!-- Header appear/disappear on scroll -->
+        <script>
+            const header = document.querySelector('header');
+            let previousScrollPosition = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollPosition = window.scrollY;
+
+                if (currentScrollPosition <= 0 || currentScrollPosition < previousScrollPosition) {
+                    header.classList.remove('-translate-y-full');
+                } else {
+                    header.classList.add('-translate-y-full');
+                }
+
+                previousScrollPosition = currentScrollPosition;
+            }, { passive: true });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./../../assets/css/output.css" rel="stylesheet">
+
+        <title>Max Mohr - Campaign management</title>
+        <meta name="description" content="Max Mohr - Campaign management">
+
+        <link href="/">
+    </head>
+
+    <body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 antialiased text-pretty">
+        <!-- Header -->
+        <header class="sticky top-0 z-10 border-b border-slate-200 transition-transform duration-200 ease-in-out dark:border-slate-500 backdrop-blur-lg">
+            <nav class="mx-auto flex flew-row max-w-5xl px-6 py-4 text-slate-700 dark:text-slate-300">
+                <a href="/" class=" hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">home</a>
+                <p class="cursor-default">/</p>
+                <a href="/projects" class="hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">projects</a>
+                <p class="cursor-default">/campaign-management</p>
+            </nav>
+        </header>
+
+        <main class="mx-auto max-w-5xl px-6 pt-6 pb-16">
+            <!-- Project header -->
+            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
+                <p class="text-lg">
+                    2021
+                </p>
+                <span class="text-md cursor-default">•</span>
+                <p class="text-lg">
+                    Consultant for analytics and development
+                </p>
+            </div>
+            <h1 class="mt-16 text-4xl font-bold tracking-tight">
+                Campaign management
+            </h1>
+
+            <!-- Content -->
+            <div class="flex flex-col mt-6 gap-4 text-2xl/9 text-slate-700 dark:text-slate-300">
+                <p>
+                    Campaigns are a crucial part of any marketing strategy and can have a significant impact on a company's success. However, drafting and managing campaigns can be a complex and time-consuming task, especially when dealing with multiple channels and stakeholders. To address this challenge of an automotive captive, we supported in the technical implementation of the campaigns as well as the maintenance and analysis of their results.
+                </p>
+                <p>
+                    Campaign management meant handling the entire process of creating, executing, and analyzing marketing campaigns. We stored and maintained the corresponding user and campaign data in a Oracle warehouse which in turn was connected to major data platforms of the client. Packages inside the warehouse were used to compute central KPIs, automate the creation of campaigns and the analysis of their results. Connected to Excel via Visual Basic scripts, we were able to access and select relevant data for the campaigns or to analyze the results in pre-built dashboards.
+                </p>
+                <p>
+                    While many campaigns were scheduled regularly and could be almost fully automated, others required more manual intervention and customization to meet specific goals and target audiences. Via Jira, the client and us were able to manage the all parts of the campaign management, from planning and execution to analysis and reporting. This allowed us to track progress and identify issues.
+                </p>
+                <p>
+                    In the end, we left the client with a well maintained and reduced data warehouse, much optimized package scripts as well as a robust Excel to access the data and create reports. Our methods and codebase were well documented, also leveraging Confluence.
+                </p>
+                <p class="mt-4 italic">
+                    Personal note. This was my first professional IT project after joining BearingPoint. Through learning-on-the-job, I grasped many concepts such as database management and SQL, Excel macros and dashboards, agile project management and so on. Small touchpoints with customer predictions led to my interest and later studies in data science.
+                </p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <nav class="mx-auto flex max-w-5xl flex-row gap-2 items-center justify-left px-6 py-4 text-slate-700 dark:text-slate-300">
+                <p class="cursor-default">© 2026 Max Mohr</p>
+                <span class="text-xs cursor-default">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="hover:text-slate-600 dark:hover:text-slate-400 cursor-pointer">Repository</a>
+            </nav>
+        </footer>
+
+        <!-- Header appear/disappear on scroll -->
+        <script>
+            const header = document.querySelector('header');
+            let previousScrollPosition = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollPosition = window.scrollY;
+
+                if (currentScrollPosition <= 0 || currentScrollPosition < previousScrollPosition) {
+                    header.classList.remove('-translate-y-full');
+                } else {
+                    header.classList.add('-translate-y-full');
+                }
+
+                previousScrollPosition = currentScrollPosition;
+            }, { passive: true });
+        </script>
+    </body>
+</html>

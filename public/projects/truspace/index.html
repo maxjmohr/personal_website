@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./../../assets/css/output.css" rel="stylesheet">
+
+        <title>Max Mohr - TruSpace</title>
+        <meta name="description" content="Max Mohr - TruSpace">
+
+        <link href="/">
+    </head>
+
+    <body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 antialiased text-pretty">
+        <!-- Header -->
+        <header class="sticky top-0 z-10 border-b border-slate-200 transition-transform duration-200 ease-in-out dark:border-slate-500 backdrop-blur-lg">
+            <nav class="mx-auto flex flew-row max-w-5xl px-6 py-4 text-slate-700 dark:text-slate-300">
+                <a href="/" class=" hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">home</a>
+                <p class="cursor-default">/</p>
+                <a href="/projects" class="hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">projects</a>
+                <p class="cursor-default">/truspace</p>
+            </nav>
+        </header>
+
+        <main class="mx-auto max-w-5xl px-6 pt-6 pb-16">
+            <!-- Project header -->
+            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
+                <p class="text-lg">
+                    2025
+                </p>
+                <span class="text-normal cursor-default">•</span>
+                <p class="text-lg">
+                    Consultant for development and growth
+                </p>
+            </div>
+            <h1 class="mt-16 text-4xl font-bold tracking-tight">
+                TruSpace
+            </h1>
+            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
+                <a href="https://web.truspace.dev" target="_blank" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                    About
+                </a>
+                <span class="text-lg cursor-default">•</span>
+                <a href="https://github.com/openkfw/TruSpace" target="_blank" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                    GitHub
+                </a>
+                <span class="text-lg cursor-default">•</span>
+                <a href="https://truspace.dev/login" target="_blank" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                    Sandbox
+                </a>
+            </div>
+
+            <!-- Content -->
+            <div class="flex flex-col mt-6 gap-4 text-2xl/9 text-slate-700 dark:text-slate-300">
+                <p>
+                    Inter-institutional collaboration is tricky. Each institution has its own processes, software and data solutions and security requirements. Exchanging documents is often done via email, which is inefficient. Handing out guest rights to internal systems always keeps one party in control of the data. And temporary file sharing services are often not secure enough for sensitive data; or not user-friendly enough.
+                </p>
+                <p>
+                    Driven by our client's need for a secure way to share files in their (international) projects, we developed TruSpace, an open-source application for decentralized document management. TruSpace allows institutions to collaborate on documents without giving up control of their data. Based on
+                    <a href="https://ipfs.tech"
+                    target="_blank"
+                    class="hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                        IPFS (InterPlanetary File System)
+                    </a>
+                    each institution can host its own TruSpace instance. Each node can connect to other nodes using secure network keys. Documents are then stored, managed and accessed via the decentralized IPFS network. This ensures that each institution retains equal sovereign control over the data, regardless of which node the data is stored on
+                    <a class="italic">
+                        (auf Augenhöhe).
+                    </a>
+                    Dependency risks are minimized, as all data is decentralized and cannot be manipulated or censored by a single party.
+                </p>
+                <p>
+                    We designed TruSpace as an open-source solution, easily usable, deployable and maintainable. The app itself is built with a modern tech-stack, including React and Typescript for the frontend, and Node.js and Express for the backend. The app and IPFS network services run in containerized environments. Further, OpenWebUI and Ollama are integrated for on-device and sovereign AI-assisted document analysis. This makes TruSpace quickly deployable and maintainable, also added with handy configuration and starting scripts. The codebase is well documented and structured, allowing others to contribute easily. The app is designed to be user-friendly and intuitive, with a focus on accessibility and usability.
+                </p>
+                <p>
+                    <a class="italic">
+                        What does the future hold?
+                    </a>
+                    While our client themselves can benefit from TruSpace, we see a lot of potential for other institutions to use TruSpace as well. To engage with possible users and developers, we attended lots of onsite and online fairs and conferences, including re:publica and Fosdem, and gathered and implemented their feedback. Documentations, tutorials and a sandbox environment are already available on the TruSpace website and help interested parties to get started with TruSpace. The foundation is now laid, finding suitable use cases and building a community around TruSpace will be the true key to its success.
+                </p>
+            </div>
+
+            <!-- Gallery -->
+            <div class="my-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <iframe class="h-full min-h-60 w-full rounded-md dark:brightness-85" src="https://www.youtube.com/embed/Tkhag_dVfhc" title="The TruSpace Story - a tale of sovereign data exchange" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" decoding="async"></iframe>
+                <img class="h-auto max-w-full rounded-md dark:brightness-85" src="./images/republica.png" alt="Me at re:publica" loading="lazy" decoding="async">
+                <img class="h-auto max-w-full rounded-md dark:brightness-85" src="./images/republica2.png" alt="Chocolate at re:publica" loading="lazy" decoding="async">
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <nav class="mx-auto flex max-w-5xl flex-row gap-2 items-center justify-left px-6 py-4 text-slate-700 dark:text-slate-300">
+                <p class="cursor-default">© 2026 Max Mohr</p>
+                <span class="text-xs cursor-default">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="hover:text-slate-600 dark:hover:text-slate-400 cursor-pointer">Repository</a>
+            </nav>
+        </footer>
+
+        <!-- Header appear/disappear on scroll -->
+        <script>
+            const header = document.querySelector('header');
+            let previousScrollPosition = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollPosition = window.scrollY;
+
+                if (currentScrollPosition <= 0 || currentScrollPosition < previousScrollPosition) {
+                    header.classList.remove('-translate-y-full');
+                } else {
+                    header.classList.add('-translate-y-full');
+                }
+
+                previousScrollPosition = currentScrollPosition;
+            }, { passive: true });
+        </script>
+    </body>
+</html>

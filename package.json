@@ -1,8 +1,22 @@
 {
-  "dependencies": {
-    "tailwindcss": "^4.0.0"
+  "name": "personal_website_v4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./public/index.html",
+  "scripts": {
+    "dev:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/assets/css/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./public/assets/css/output.css --minify",
+    "serve": "cd public && python3 -m http.server 8080",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.16"
+    "@tailwindcss/cli": "^4.3.2",
+    "tailwindcss": "^4.3.2"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true
   }
 }
