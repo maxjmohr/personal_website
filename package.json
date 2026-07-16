@@ -1,7 +1,7 @@
 {
-  "name": "personal_website_v4",
+  "name": "mywebsite",
   "version": "1.0.0",
-  "description": "",
+  "description": "My personal website.",
   "main": "./public/index.html",
   "scripts": {
     "dev:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/assets/css/output.css --watch",

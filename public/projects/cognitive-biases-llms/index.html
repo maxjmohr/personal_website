@@ -5,54 +5,54 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link href="./../../assets/css/output.css" rel="stylesheet">
 
-        <title>Max Mohr - Cognitive Biases LLMs</title>
-        <meta name="description" content="Max Mohr - Cognitive Biases LLMs">
+        <title>Max Mohr · Cognitive Biases LLMs</title>
+        <meta name="description" content="Max Mohr · Cognitive Biases LLMs">
 
         <link href="/">
     </head>
 
-    <body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 antialiased text-pretty">
+    <body class="body">
         <!-- Header -->
-        <header class="sticky top-0 z-10 border-b border-slate-200 transition-transform duration-200 ease-in-out dark:border-slate-500 backdrop-blur-lg">
-            <nav class="mx-auto flex flew-row max-w-5xl px-6 py-4 text-slate-700 dark:text-slate-300">
-                <a href="/" class=" hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">home</a>
-                <p class="cursor-default">/</p>
-                <a href="/projects" class="hover:text-slate-500 hover:dark:text-slate-400 cursor-pointer">projects</a>
-                <p class="cursor-default">/cognitive-biases-llms</p>
+        <header class="header">
+            <nav class="header-content">
+                <a href="/" class=" header-link">home</a>
+                <p>/</p>
+                <a href="/projects" class="header-link">projects</a>
+                <p>/cognitive-biases-llms</p>
             </nav>
         </header>
 
-        <main class="mx-auto max-w-5xl px-6 pt-6 pb-16">
+        <main class="main">
             <!-- Project header -->
-            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
-                <p class="text-lg">
+            <div class="project-page-tags">
+                <p>
                     2024
                 </p>
-                <span class="text-normal cursor-default">•</span>
-                <p class="text-lg">
+                <span class="project-page-tags-divider">•</span>
+                <p>
                     Master's thesis
                 </p>
             </div>
-            <h1 class="mt-16 text-4xl font-bold tracking-tight">
+            <h1 class="project-page-title">
                 Human cognitive biases in LLMs
             </h1>
-            <div class="flex flex-row items-center mt-4 gap-2 text-slate-700 dark:text-slate-300">
-                <a href="./thesis/cognitive-biases-llms.pdf" target="_blank" rel="noopener noreferrer" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+            <div class="project-page-links">
+                <a href="./thesis/cognitive-biases-llms.pdf" target="_blank" rel="noopener noreferrer" class="project-page-links-hoverable">
                     Thesis
                 </a>
-                <span class="text-lg cursor-default">•</span>
-                <a href="https://github.com/maxjmohr/how-biased-are-llms" target="_blank" class="text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">
+                <span class="project-page-links-divider">•</span>
+                <a href="https://github.com/maxjmohr/how-biased-are-llms" target="_blank" class="project-page-links-hoverable">
                     GitHub
                 </a>
             </div>
 
             <!-- Content -->
-            <div class="flex flex-col mt-6 gap-4 text-2xl/9 text-slate-700 dark:text-slate-300">
+            <div class="project-page-content">
                 <p>
                     As I was finishing my master's degree, LLMs were THE hot topic. Each month, new breakthrough innovations were presented. With more models and, especially, more capable models, came more users and use cases. While the space of LLMs was growing rapidly, so did the criticisms regarding potential biases and harmful uses. Therefore for my master's thesis, we studied how much LLMs would exhibit human cognitive biases in their decision-making processes. With some light research from a previous student project, we took the research one step further to analyze more models, more biases and different prompts, all in a standardized manner.
                 </p>
 
-                <button command="show-modal" commandfor="dialog" class="text-left text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">Wanna take a shortcut? Only read the abstract</button>
+                <button command="show-modal" commandfor="dialog" class="text-left text-xl hover:text-slate-500 dark:hover:text-slate-400 cursor-pointer">Wanna take a shortcut? Only read the abstract <span aria-hidden="true">↗</span></button>
                 <el-dialog>
                   <dialog id="dialog" aria-labelledby="dialog-title" class="fixed inset-0 size-auto max-h-none max-w-none overflow-y-auto bg-transparent backdrop:bg-transparent">
                     <el-dialog-backdrop class="fixed inset-0 bg-slate-100/75 dark:bg-slate-950/75 transition-opacity data-closed:opacity-0 data-enter:duration-300 data-enter:ease-out data-leave:duration-200 data-leave:ease-in" onclick="document.getElementById('dialog').close()"></el-dialog-backdrop>
@@ -110,10 +110,10 @@
 
         <!-- Footer -->
         <footer>
-            <nav class="mx-auto flex max-w-5xl flex-row gap-2 items-center justify-left px-6 py-4 text-slate-700 dark:text-slate-300">
-                <p class="cursor-default">© 2026 Max Mohr</p>
-                <span class="text-xs cursor-default">•</span>
-                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="hover:text-slate-600 dark:hover:text-slate-400 cursor-pointer">Repository</a>
+            <nav class="footer">
+                <p>© 2026 Max Mohr</p>
+                <span class="footer-divider">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="footer-link">Repository</a>
             </nav>
         </footer>
 
