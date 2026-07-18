@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./../assets/css/output.css" rel="stylesheet">
+
+        <title>Max Mohr · Projects</title>
+        <meta name="description" content="Project work by Max Mohr">
+
+        <link href="/">
+    </head>
+
+    <body class="body">
+        <!-- Header -->
+        <header class="header">
+            <nav class="header-content">
+                <a href="/" class="header-link">home</a>
+                <p>/projects</p>
+            </nav>
+        </header>
+
+        <main class="main">
+            <!-- Total project work -->
+            <h1 class="mt-16 text-4xl font-bold tracking-tight">
+                Project work
+            </h1>
+            <a href="/projects/truspace" class="project-card mt-4">
+                <p class="project-card-title">
+                    TruSpace
+                </p>
+                <p class="project-card-description">
+                    an open-source application for decentralized document management. developed for collaboration between institutions with a focus on data ownership and digital sovereignity. designed to be user- and admin-friendly.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2025
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Consultant for development and growth
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/extracting-finance-data" class="project-card">
+                <p class="project-card-title">
+                    Extracting financial data from bank statements
+                </p>
+                <p class="project-card-description">
+                    semi-automated collection of financial data for study analysis. built and hosted entire stack from extraction application, data pipeline and database to reporting and quality assurance dashboards.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2025
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Lead developer
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/governance-optimization" class="project-card">
+                <p class="project-card-title">
+                    Optimizing governance processes and responsibilities
+                </p>
+                <p class="project-card-description">
+                    reduction of existing governance processes with role allocations by 25%. mapping and clustering of >3,000 data elements to business experts.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2024
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Consultant for governance and data management
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/cognitive-biases-llms" class="project-card">
+                <p class="project-card-title">
+                    Human cognitive biases in LLMs
+                </p>
+                <p class="project-card-description">
+                    exploring the existence of human cognitive biases in large language models and their impact on the output of these models. creating a standardized and extendable framework to streamline the evaluation.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2024
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Master's thesis
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/voucher-assignment" class="project-card">
+                <p class="project-card-title">
+                    Smart voucher assignment
+                </p>
+                <p class="project-card-description">
+                    optimizing the voucher assignment for existing customers of an e-commerce retailer using machine learnng.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2023
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Student project
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/fynd" class="project-card">
+                <p class="project-card-title">
+                    fynd
+                </p>
+                <p class="project-card-description">
+                    find your next destination based on your previous visits. fynd compares locations on various criteria and recommends similar vacation spots you might like.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2023
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Student project
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/car-modernity" class="project-card">
+                <p class="project-card-title">
+                    Scoring cars' design modernity
+                </p>
+                <p class="project-card-description">
+                    segmenting the automobile of an image and rating its design modernity.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2023
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Student project
+                    </p>
+                </div>
+            </a>
+            <a href="/projects/campaign-management" class="project-card">
+                <p class="project-card-title">
+                    Campaign management
+                </p>
+                <p class="project-card-description">
+                    running marketing campaigns, analysing their results and managing the corresponding warehouse.
+                </p>
+                <div class="project-card-tags">
+                    <p>
+                        2021
+                    </p>
+                    <span class="project-card-tags-divider">•</span>
+                    <p>
+                        Consultant for analytics and development
+                    </p>
+                </div>
+            </a>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <nav class="footer">
+                <p>© 2026 Max Mohr</p>
+                <span class="footer-divider">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="footer-link">Repository</a>
+            </nav>
+        </footer>
+
+        <!-- Header appear/disappear on scroll -->
+        <script>
+            const header = document.querySelector('header');
+            let previousScrollPosition = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollPosition = window.scrollY;
+
+                if (currentScrollPosition <= 0 || currentScrollPosition < previousScrollPosition) {
+                    header.classList.remove('-translate-y-full');
+                } else {
+                    header.classList.add('-translate-y-full');
+                }
+
+                previousScrollPosition = currentScrollPosition;
+            }, { passive: true });
+        </script>
+    </body>
+</html>
