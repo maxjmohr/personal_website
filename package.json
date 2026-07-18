@@ -7,7 +7,9 @@
     "dev:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/assets/css/output.css --watch",
     "build": "npx @tailwindcss/cli -i ./src/input.css -o ./public/assets/css/output.css --minify",
     "serve": "cd public && python3 -m http.server 8080",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler preview"
   },
   "keywords": [],
   "author": "",
@@ -17,6 +19,12 @@
     "tailwindcss": "^4.3.2"
   },
   "allowScripts": {
-    "@parcel/watcher@2.5.1": true
+    "@parcel/watcher@2.5.1": true,
+    "esbuild@0.28.1": true,
+    "sharp@0.34.5": true,
+    "workerd@1.20260714.1": true
+  },
+  "dependencies": {
+    "wrangler": "^4.112.0"
   }
 }
