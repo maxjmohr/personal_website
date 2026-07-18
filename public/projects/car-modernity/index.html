@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./../../assets/css/output.css" rel="stylesheet">
+
+        <title>Max Mohr · Car modernity</title>
+        <meta name="description" content="Max Mohr · Car modernity">
+
+        <link href="/">
+    </head>
+
+    <body class="body">
+        <!-- Header -->
+        <header class="header">
+            <nav class="header-content">
+                <a href="/" class=" header-link">home</a>
+                <p>/</p>
+                <a href="/projects" class="header-link">projects</a>
+                <p>/car-modernity</p>
+            </nav>
+        </header>
+
+        <main class="main">
+            <!-- Project header -->
+            <div class="project-page-tags">
+                <p>
+                    2023
+                </p>
+                <span class="project-page-tags-divider">•</span>
+                <p>
+                    Student project
+                </p>
+            </div>
+            <h1 class="project-page-title">
+                Scoring cars' design modernity
+            </h1>
+            <div class="project-page-links">
+                <a href="https://huggingface.co/spaces/maxjmohr/MSc_02_PDL_A4" target="_blank" class="project-page-links-hoverable">
+                    Application
+                </a>
+                <span class="project-page-links-divider">•</span>
+                <a href="https://github.com/maxjmohr/MSc_02_Practical_Deep_Learning" target="_blank" class="project-page-links-hoverable">
+                    GitHub
+                </a>
+            </div>
+
+            <!-- Content -->
+            <div class="project-page-content">
+                <p class="italic">
+                    Detailed description coming soon.
+                </p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <nav class="footer">
+                <p>© 2026 Max Mohr</p>
+                <span class="footer-divider">•</span>
+                <a href="https://github.com/maxjmohr/personal_website" target="_blank" rel="noopener noreferrer" class="footer-link">Repository</a>
+            </nav>
+        </footer>
+
+        <!-- Header appear/disappear on scroll -->
+        <script>
+            const header = document.querySelector('header');
+            let previousScrollPosition = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollPosition = window.scrollY;
+
+                if (currentScrollPosition <= 0 || currentScrollPosition < previousScrollPosition) {
+                    header.classList.remove('-translate-y-full');
+                } else {
+                    header.classList.add('-translate-y-full');
+                }
+
+                previousScrollPosition = currentScrollPosition;
+            }, { passive: true });
+        </script>
+    </body>
+</html>
